@@ -1,0 +1,20 @@
+{
+  "name": "@image-lite/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "dependencies": {
+    "@cf-wasm/photon": "^0.3.4",
+    "hono": "^4.7.0",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250313.0",
+    "typescript": "~5.9.3",
+    "wrangler": "^4.0.0"
+  }
+}

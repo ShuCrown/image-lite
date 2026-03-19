@@ -1,0 +1,5 @@
+{
+  "name": "image-lite",
+  "compatibility_date": "2025-03-14",
+  "pages_build_output_dir": "../web/dist",
+}
